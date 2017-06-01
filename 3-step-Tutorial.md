@@ -1,4 +1,4 @@
-# Step by step Tutorial
+# 3 step Tutorial
 You can create a simple chart in a few simple steps.
 1. create the chart
 2. set the data ( and the options )
