@@ -1,8 +1,8 @@
 # 3 step Tutorial
 You can create a simple chart in a few simple steps.
-1. create the chart
-2. set the data ( and the options )
-3. show the chart
+[1. create the chart](https://github.com/nnnik/gdiChartLib/wiki/3-step-Tutorial#1-create-the-chart)
+[2. set the data ( and the options )](https://github.com/nnnik/gdiChartLib/wiki/3-step-Tutorial#2-set-the-data--and-the-options-)
+[3. show the chart](https://github.com/nnnik/gdiChartLib/wiki/3-step-Tutorial#3-show-the-chart)
 Of course you can always change the options and the data later.
 I will now show you how these steps look inside the code.
 ### 0. Preparations
