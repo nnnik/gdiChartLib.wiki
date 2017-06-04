@@ -7,7 +7,7 @@ You can create a simple chart in a few simple steps.
 Of course you can always change the options and the data later.
 I will now show you how these steps look inside the code.
 ### 0. Preparations
-Before we start working with gdipChar.ahk we need to prepare some things.  
+Before we start working with gdipChart.ahk we need to prepare some things.  
 First we need to make sure that you included the library
 ```AutoHotkey
 #Include gdipChart.ahk
