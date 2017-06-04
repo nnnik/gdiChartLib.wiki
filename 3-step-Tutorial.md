@@ -44,4 +44,4 @@ GUI,Show,w600 h400
 ```
 With this we have created our first chart.
 
-After this I still reccomend getting an [overview over the chart](https://github.com/nnnik/gdiChartLib/wiki/Overview-over-the-chart) and read up on [common practices](https://github.com/nnnik/gdiChartLib/wiki/Common-Practices).
+After this I still recommend getting an [overview over the chart](https://github.com/nnnik/gdiChartLib/wiki/Overview-over-the-chart) and read up on [common practices](https://github.com/nnnik/gdiChartLib/wiki/Common-Practices).
