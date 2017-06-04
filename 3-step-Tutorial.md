@@ -21,7 +21,7 @@ GUI +hwndGUI1 ;get the windows hWND
 ### 1. create the chart
 To create the chart you simply have to create a chart object:
 ```AutoHotkey
-chart := new gdipChart( GUI1, "", [ 0, 0, 10, 10] )
+chart := new gdipChart( GUI1, "", [ 0, 0, 10, 10 ] )
 ```
 This chart object now uses the GUI we just created. This was defined by passing the hWND GUI1.
 The second parameter controls the placement of the chart on the GUI. Currently it will take up the entire GUI.
@@ -29,7 +29,7 @@ The third parameter controls which portion of the graph we will see - more of th
 ### 2. set the data ( and the options )
 To add the data you will have to add a dataStream to the chart by calling:
 ```AutoHotkey
-stream := chart.addDataStream( [ [ 0, 0 ], [ 2, 3], [ 3, 1], [ 5, 10 ] ] )
+stream := chart.addDataStream( [ [ 0, 0 ], [ 2, 3 ], [ 3, 1 ], [ 5, 10 ] ] )
 ```
 The data stream we just created contains data from the first parameter. It is an array of points.
 You can add multiple data streams that way. The points we just entered will be put drawn on our GUI and connected by lines to create our chart. It is essential that we store the return of this function.
