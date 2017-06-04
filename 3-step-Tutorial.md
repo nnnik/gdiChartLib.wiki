@@ -12,8 +12,8 @@ First we need to make sure that you included the library
 ```AutoHotkey
 #Include gdipChart.ahk
 ```
-Afterwards we need to create a GUI to display our chart on. And we need the GUIs Handle (hWND) to create the chart.
-Currently it is not possible to create a chart without a Window though there are plans for that in the future.
+Afterwards we need to create a GUI to display our chart on. And we need the GUIs handle (hWND) to create the chart.
+Currently it is not possible to create a chart without a window though there are plans for that in the future.
 ```AutoHotkey
 GUI,New       ;create the window
 GUI +hwndGUI1 ;get the windows hWND
